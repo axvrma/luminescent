@@ -1,6 +1,7 @@
 'use client';
 import Link from 'next/link';
-import { useState } from 'react';
+import { startLandingAnalytics } from './landingAnalytics';
+import { useEffect, useState } from 'react';
 import {
   ArrowRight,
   ArrowUpRight,
@@ -35,6 +36,11 @@ const palettes = [
   { name: 'mint', hex: '#6ee7b7' },
 ] as const;
 export function HomeClient() {
+  useEffect(() => {
+    if (process.env.NODE_ENV === 'production') {
+      return startLandingAnalytics(process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID);
+    }
+  }, []);
   const [accent, setAccent] = useState<GlowColor>('peach');
   const [theme, setTheme] = useState<'dark' | 'light'>('dark');
   const [intensity, setIntensity] = useState(72);
