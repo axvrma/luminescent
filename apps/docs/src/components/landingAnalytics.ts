@@ -17,7 +17,11 @@ export function startLandingAnalytics(value?: string) {
   Object.assign(w, { [`ga-disable-${id}`]: false });
   if (!ready) {
     w.dataLayer ??= [];
-    w.gtag ??= function () { w.dataLayer?.push(arguments); };
+    w.gtag ??= function () {
+      // Google tag distinguishes commands from data by their Arguments object.
+      // eslint-disable-next-line prefer-rest-params
+      w.dataLayer?.push(arguments);
+    };
     w.gtag("js", new Date());
     ready = new Promise<void>((resolve, reject) => {
       const script = document.createElement("script");
