@@ -24,7 +24,8 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "NOTICE"
   ],
   "peerDependencies": {
     "react": "^18.0.0 || ^19.0.0",
@@ -95,8 +96,9 @@
     "Safari >= 16",
     "iOS >= 16"
   ],
-  "license": "MIT",
+  "license": "Apache-2.0",
   "description": "Luminous, accessible React components with scoped themes and native form controls.",
+  "author": "Abhishek Verma (https://axvrma.com)",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/axvrma/luminescent.git",

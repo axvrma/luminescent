@@ -2,6 +2,8 @@
   "name": "luminescent-workspace",
   "version": "0.0.0",
   "private": true,
+  "license": "Apache-2.0",
+  "author": "Abhishek Verma (https://axvrma.com)",
   "workspaces": [
     "packages/*",
     "apps/*"
