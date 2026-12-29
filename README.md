@@ -63,4 +63,12 @@ The manifest remains **0.1.7**. These changes are **unreleased**. A maintainer c
 
 Netlify serves the Next.js documentation portal at `/` and Storybook at `/stroybook/` via `netlify.toml`. Run `npm run build` (or `npm run build:docs`) at the repository root to build the library, Storybook and docs together. The Storybook build is copied into the docs app's public directory before Next.js builds. The docs header and sidebar link to Storybook; `/stroybook` redirects to `/stroybook/` so its assets and story links resolve correctly. Both `npm run dev` and `npm run dev:docs` prepare Storybook before starting the docs server; run `npm run build-storybook` again to refresh its bundled stories after editing them. Set `NEXT_PUBLIC_SITE_URL` to the actual production origin for social and sitemap URLs. Builds use local system fonts and do not depend on a network font fetch.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md), [the audit](docs/architecture/audit.md), and [MIT License](LICENSE).
+See [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md) and [the audit](docs/architecture/audit.md).
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE). Copyright 2026 [Abhishek Verma](https://axvrma.com).
+
+You are welcome to use, change and share this code. If you redistribute it or something built from it, keep the license and the attribution in [NOTICE](NOTICE), and state what you changed. Suggested credit:
+
+> Based on [Luminescent](https://github.com/axvrma/luminescent) by [Abhishek Verma](https://axvrma.com)

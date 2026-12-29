@@ -80,6 +80,10 @@ try {
     'Packed license missing',
   );
   assert(
+    packed.files.some((file) => file.path === 'NOTICE'),
+    'Packed attribution notice missing',
+  );
+  assert(
     !packed.files.some((file) => /stories|\.test\.|App\.|main\.|dev\.css/.test(file.path)),
     'Development code leaked into package',
   );

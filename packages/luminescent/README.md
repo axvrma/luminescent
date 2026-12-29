@@ -41,4 +41,4 @@ The repository retains version 0.1.7 pending release. Changes described here are
 
 Run npm ci from the monorepo root, then npm run dev, npm run storybook, or npm run dev:playground. See CONTRIBUTING.md in the repository for validation/release commands.
 
-[Source and documentation](https://github.com/axvrma/luminescent) · MIT License
+[Source and documentation](https://github.com/axvrma/luminescent) · Apache License 2.0 · by [Abhishek Verma](https://axvrma.com)

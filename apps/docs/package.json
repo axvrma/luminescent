@@ -11,7 +11,7 @@
   "dependencies": {
     "@next/third-parties": "^16.4.6",
     "clsx": "^2.1.1",
-    "framer-motion": "^12.40.0",
+    "framer-motion": "^15.0.3",
     "gray-matter": "^4.0.3",
     "lucide-react": "^1.16.0",
     "luminescent": "*",
